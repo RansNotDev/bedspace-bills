@@ -1,4 +1,4 @@
-# 🏠 Bedspace Bill Management System
+# Bedspace Bill Manager
 
 A full-stack web app for managing shared utility bills in a Filipino bedspace or boarding house. **All bill amounts in the product are Philippine Peso (PHP).**
 
